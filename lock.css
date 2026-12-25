@@ -1,0 +1,17 @@
+@font-face { font-family: Archivo; src: url(archivo.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: 1fr 23px minmax(9rem, 32vh); background: #dde3ea; color: #15202f; font: 400 1rem/1.5 Archivo, system-ui, sans-serif; }
+main { align-self: end; width: min(100%, 46rem); padding: 2rem clamp(1.25rem, 6vw, 6rem) 2.5rem; }
+h1 { margin: 0; font-size: clamp(2.75rem, 9vw, 5.5rem); font-weight: 780; font-stretch: 68%; line-height: 0.95; }
+p { margin: 1rem 0 0; font-size: 1.1rem; color: #4d5a6e; max-width: 40ch; }
+form { margin-top: 1.75rem; }
+label { display: block; font-weight: 650; margin-bottom: 0.35rem; }
+.row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+input { flex: 1 1 14rem; min-width: 0; max-width: 22rem; font: inherit; font-size: 1.1rem; padding: 0.6rem 0.75rem; border: 1px solid #5d6b80; border-radius: 4px; background: #fff; color: inherit; }
+button { font: inherit; font-size: 1.1rem; font-weight: 600; padding: 0.6rem 1.4rem; border: 0; border-radius: 4px; background: #1d3f8f; color: #fff; cursor: pointer; }
+button:hover { background: #142d69; }
+button:disabled { opacity: 0.5; }
+:focus-visible { outline: 3px solid #1d3f8f; outline-offset: 2px; }
+#note { min-height: 1.6em; font-size: 1rem; font-weight: 600; color: #15202f; }
+.shelf { background: linear-gradient(#1d3f8f 78%, #142d69 78%); }
